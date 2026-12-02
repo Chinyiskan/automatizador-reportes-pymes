@@ -1,0 +1,11 @@
+﻿Factura;Fecha;Asesor;Item;Linea;Cant.;Precio;Pago;Status
+FAC-2001;2026-10-01;  María Torres;Licencia CRM Pro;software;3;180000;PSE;Completado
+FAC-2002;04/10/2026;Juan Díaz;Soporte Mensual Pyme;Servicios ;2;$250,000;Transferencia;Completado
+FAC-2003;2026-10-07;maria torres;Auditoría de Datos;Consultoría;1;450000;Transferencia;Completado
+FAC-2004;10/10/2026;Sofía Castro;Capacitación Excel;Formación;4;95000;Tarjeta Crédito;Completado
+FAC-2005;2026-10-13;Juan Díaz;Módulo Facturación;Software;2;320000;PSE;Completado
+FAC-2005;2026-10-13;Juan Díaz;Módulo Facturación;Software;2;320000;PSE;Completado
+FAC-2006;16/10/2026;María Torres;Licencia CRM Pro;Software;2;180000;Efectivo;Completado
+FAC-2007;2026-10-20;Sofía Castro;Soporte Mensual Pyme;Servicios;3;250000;Transferencia;Completado
+FAC-2008;24/10/2026;Juan Díaz;Auditoría de Datos;Consultoría;1;450000;Transferencia;Cancelado
+FAC-2009;2026-10-28;María Torres;Módulo Facturación;Software;1;320000;Tarjeta Crédito;Completado

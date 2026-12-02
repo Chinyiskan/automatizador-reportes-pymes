@@ -1,0 +1,10 @@
+order_id,order_date,sales_rep,product_name,category,qty,unit_price,payment_method,order_status
+WEB-4001,2026-10-01,Canal Web,Licencia CRM Pro,Software,4,180000.00,Tarjeta Crédito,Completado
+WEB-4002,2026-10-04,Canal Web,Módulo Facturación,Software,3,320000.00,PSE,Completado
+WEB-4003,2026-10-08,Canal Web,Capacitación Excel,Formación,6,95000.00,PSE,Completado
+WEB-4004,2026-10-11,Canal Web,Licencia CRM Pro,Software,2,180000.00,Tarjeta Crédito,Cancelado
+WEB-4005,2026-10-14,Canal Web,Soporte Mensual Pyme,Servicios,4,250000.00,PSE,Completado
+WEB-4006,2026-10-17,Canal Web,Licencia CRM Pro,Software,5,180000.00,Tarjeta Crédito,Completado
+WEB-4007,2026-10-21,Canal Web,Módulo Facturación,Software,2,320000.00,PSE,Completado
+WEB-4008,2026-10-24,Canal Web,Capacitación Excel,Formación,5,95000.00,Tarjeta Crédito,Completado
+WEB-4009,2026-10-29,Canal Web,Auditoría de Datos,Consultoría,2,450000.00,Transferencia,Completado
